@@ -14,3 +14,5 @@ coding agent ships with, or the `reviewer` agent of this setup.
 - Check that a behaviour change has a test that fails without it.
 - Do not report what a formatter or linter already enforces.
 - When nothing is wrong, say so in one line.
+- When you act on a review, check each finding against the code first. A finding that is wrong
+  for this codebase gets an answer with evidence, not a change.
